@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\frmguidedata_storing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmguidedata_storing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\frmdatashow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmdatashow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\frmedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\frmaddtourist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmaddtourist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\frmaddtourist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmaddtourist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|e:\\isdb\\project\\ado.net\\1291163 _project on module_05\\work_01\\frmguidedata_storing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmguidedata_storing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\frmdatashow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmdatashow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\IsDB\\Project\\ADO.net\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\work_01\\frmedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22070726-7925-4E8D-9E37-BB2484408D7C}|WORK_01\\WORK_01.csproj|solutionrelative:work_01\\frmedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\App.config",
+              "RelativeDocumentMoniker": "WORK_01\\App.config",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\App.config",
+              "RelativeToolTip": "WORK_01\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-10T06:21:21.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmMain.cs",
+              "RelativeDocumentMoniker": "WORK_01\\frmMain.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmMain.cs [Design]",
+              "RelativeToolTip": "WORK_01\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:10:53.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmEdit.cs",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmEdit.cs",
+              "RelativeDocumentMoniker": "WORK_01\\frmEdit.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmEdit.cs",
+              "RelativeToolTip": "WORK_01\\frmEdit.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAIA1wDEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:52:50.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmDataShow.cs [Design]",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmDataShow.cs",
+              "RelativeDocumentMoniker": "WORK_01\\frmDataShow.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmDataShow.cs [Design]",
+              "RelativeToolTip": "WORK_01\\frmDataShow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:41:00.095Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmGuideData_Storing.cs [Design]",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\FrmGuideData_Storing.cs",
+              "RelativeDocumentMoniker": "WORK_01\\FrmGuideData_Storing.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\FrmGuideData_Storing.cs [Design]",
+              "RelativeToolTip": "WORK_01\\FrmGuideData_Storing.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:02:47.938Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmGuideData_Storing.cs",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\FrmGuideData_Storing.cs",
+              "RelativeDocumentMoniker": "WORK_01\\FrmGuideData_Storing.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\FrmGuideData_Storing.cs",
+              "RelativeToolTip": "WORK_01\\FrmGuideData_Storing.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:05:15.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmDataShow.cs",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmDataShow.cs",
+              "RelativeDocumentMoniker": "WORK_01\\frmDataShow.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmDataShow.cs",
+              "RelativeToolTip": "WORK_01\\frmDataShow.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAhwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:25:25.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmAddTourist.cs",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmAddTourist.cs",
+              "RelativeDocumentMoniker": "WORK_01\\frmAddTourist.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmAddTourist.cs",
+              "RelativeToolTip": "WORK_01\\frmAddTourist.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAADsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:48:52.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmAddTourist.cs [Design]",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmAddTourist.cs",
+              "RelativeDocumentMoniker": "WORK_01\\frmAddTourist.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmAddTourist.cs [Design]",
+              "RelativeToolTip": "WORK_01\\frmAddTourist.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:22:18.264Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmMain.cs",
+              "RelativeDocumentMoniker": "WORK_01\\frmMain.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmMain.cs",
+              "RelativeToolTip": "WORK_01\\frmMain.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAEwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:11:23.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "..\\SQLQuery1.sql",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\SQLQuery1.sql",
+              "RelativeToolTip": "..\\SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-11T05:16:36.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmEdit.cs [Design]",
+              "DocumentMoniker": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmEdit.cs",
+              "RelativeDocumentMoniker": "WORK_01\\frmEdit.cs",
+              "ToolTip": "E:\\IsDB\\Project\\ADO.net\\1291163 _Project On Module_05\\WORK_01\\frmEdit.cs [Design]",
+              "RelativeToolTip": "WORK_01\\frmEdit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:34:42.709Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
